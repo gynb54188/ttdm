@@ -1,0 +1,24 @@
+{
+  "id": "ttdm",
+  "name": "天天动漫",
+  "version": "1.0.0",
+  "description": "天天动漫 · 今日更新 · 热榜 · 动漫分类 · 搜索 · 播放（多镜像自动发现）",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "*.ttdm15.me",
+    "*.ttdm12.me",
+    "*.ttdm10.me",
+    "*.ttdm7.me",
+    "*.ttdm13.me",
+    "*.ttdm16.me",
+    "*.ttdm11.me",
+    "*.ttdm00.me",
+    "img.ttfile.top"
+  ],
+  "capabilities": ["search"],
+  "baseUrl": "https://www.ttdm15.me",
+  "noHostRotation": true,
+  "allowEmptyCatalog": true
+}
